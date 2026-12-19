@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f8f8f7;
+  --bg-card: #ffffff;
+  --ink-primary: #111111;
+  --ink-secondary: #525252;
+  --border-subtle: #e4e4e7;
+  --accent-tea: #b45309;
+  --status-error: #b91c1c;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+/* 输入框 16px 防止 iOS Safari 聚焦时页面自动缩放 */
+textarea,
+input {
+  font-size: 16px;
+}
